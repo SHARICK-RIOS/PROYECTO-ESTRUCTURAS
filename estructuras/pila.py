@@ -1,4 +1,3 @@
-# estructuras/pila.py
 """Implementación desde cero de una Pila (LIFO) genérica usando nodos."""
 
 from __future__ import annotations
