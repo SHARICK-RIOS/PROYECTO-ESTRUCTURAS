@@ -1,25 +1,24 @@
 # DomiRuta Manizales — Sistema de Gestión de Domicilios
 
-Proyecto final de la asignatura **Estructuras de Datos Aplicadas (`230G8F`)**, Departamento de Sistemas e Informática, Universidad de Caldas.
+Proyecto final de la asignatura **Estructuras de Datos Aplicadas **, Ingenieríagit switch main Informática, Universidad de Caldas.
 
-Sistema de consola desarrollado en **Python 3.10+** que implementa desde cero todas las estructuras de datos lineales y no lineales vistas en el curso (sin utilizar colecciones nativas del lenguaje como soporte) para gestionar clientes, pedidos, prioridades, deshacer operaciones y reportes ordenados de una empresa de domicilios en Manizales.
+Sistema de consola desarrollado en que implementa desde cero todas las estructuras de datos lineales y no lineales vistas en el curso para gestionar clientes, pedidos, prioridades, deshacer operaciones y reportes ordenados de una empresa de domicilios en Manizales.
 
 ---
 
 ## Integrantes
-* *(Agregar nombre completo — Integrante 1)*
-* *(Agregar nombre completo — Integrante 2)*
-* *(Agregar nombre completo — Integrante 3, si aplica)*
+* *Sharick Juliana Florez R*
+* *Angie Jaramillo F*
+
 
 **Docente:** Julián David Buitrago Orozco
 
 ---
 
 ## Requisitos e Instalación
-* **Python:** `3.10` o superior (sin librerías externas).
-
+* **Python:** 
 ```bash
-git clone <URL-DEL-REPOSITORIO>
+git clone <https://github.com/SHARICK-RIOS/PROYECTO-ESTRUCTURAS.git>
 cd domiruta
 ```
 
@@ -31,7 +30,7 @@ Aplicación principal:
 python main.py
 ```
 
-Suite de pruebas automatizadas (8 casos mínimos + complementarios):
+Suite de pruebas automatizadas:
 
 ```bash
 python pruebas.py
